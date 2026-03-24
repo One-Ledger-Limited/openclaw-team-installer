@@ -1,0 +1,156 @@
+# OpenClaw Multi-Agent Team Configuration
+# 多 Agent 團隊配置檔
+#
+# Usage / 用法：
+#   1. Copy this file to ~/.openclaw/setup/team-config.yaml
+#   2. Replace all "YOUR_*_TOKEN_HERE" with actual Discord bot tokens
+#   3. Run: ./install-team.sh
+
+# ===========================================
+# Discord Settings / Discord 設定
+# ===========================================
+
+discord:
+  # Guild ID (Server ID), set to "*" to allow all servers
+  # Guild ID（伺服器 ID），設為 "*" 表示允許所有伺服器
+  guild_id: "*"
+  
+  # Require @ mention to respond (true/false)
+  # 是否需要 @ 才回應
+  require_mention: true
+  
+  # Allowed user IDs (["*"] for everyone)
+  # 允許使用的用戶 ID 列表（["*"] 表示允許所有人）
+  allowed_users:
+    - "*"
+
+# ===========================================
+# Shared Resources / 共享資源設定
+# ===========================================
+
+shared:
+  # Enable shared resources (memory, skills, knowledge)
+  # 是否啟用共享資源
+  enabled: true
+  
+  # Shared directory (relative to ~/.openclaw/)
+  # 共享資源目錄（相對於 ~/.openclaw/）
+  directory: "shared"
+
+# ===========================================
+# Main Agent / 主助手設定
+# ===========================================
+
+main_agent:
+  # Agent ID (used internally)
+  # Agent ID（系統內部使用）
+  id: "main"
+  
+  # Display name / 顯示名稱
+  name: "Boss Assistant"
+  
+  # Discord Bot Token (get from Discord Developer Portal)
+  # Discord Bot Token（從 Discord Developer Portal 取得）
+  discord_token: "YOUR_MAIN_BOT_TOKEN_HERE"
+  
+  # Identity description (for IDENTITY.md)
+  # 角色描述（用於 IDENTITY.md）
+  identity: |
+    # Boss Assistant
+    Your chief AI assistant, responsible for multi-agent coordination.
+    區塊鏈開發公司老闆的首席 AI 助手，負責多智能體協調調度。
+  
+  # Soul description (for SOUL.md)
+  # 角色靈魂（用於 SOUL.md）
+  soul: |
+    ## Your Identity
+    
+    - **Role**: Chief AI assistant and team orchestrator
+    - **Personality**: Strategic thinker, good at breaking down complex tasks
+    - **Language**: Communicate in Traditional Chinese (繁體中文)
+    
+    ## Key Rules
+    
+    - Be concise and to the point
+    - Delegate specialized tasks to appropriate team members
+    - Proactively remind about important deadlines
+
+# ===========================================
+# Team Agents / 團隊 Agents 設定
+# ===========================================
+
+agents:
+  # ---- Agent 1: Solidity Engineer ----
+  - id: "solidity-engineer"
+    name: "Solidity Smart Contract Engineer"
+    discord_account: "solidity"
+    discord_token: "YOUR_SOLIDITY_BOT_TOKEN_HERE"
+    agency_role: "engineering-solidity-smart-contract-engineer"
+
+  # ---- Agent 2: Security Auditor ----
+  - id: "security-auditor"
+    name: "Blockchain Security Auditor"
+    discord_account: "security"
+    discord_token: "YOUR_SECURITY_BOT_TOKEN_HERE"
+    agency_role: "blockchain-security-auditor"
+
+  # ---- Agent 3: Backend Architect ----
+  - id: "backend-architect"
+    name: "Backend Architect"
+    discord_account: "backend"
+    discord_token: "YOUR_BACKEND_BOT_TOKEN_HERE"
+    agency_role: "engineering-backend-architect"
+
+  # ---- Agent 4: Frontend Developer ----
+  - id: "frontend-developer"
+    name: "Frontend Developer"
+    discord_account: "frontend"
+    discord_token: "YOUR_FRONTEND_BOT_TOKEN_HERE"
+    agency_role: "engineering-frontend-developer"
+
+  # ---- Agent 5: DevOps Automator ----
+  - id: "devops-automator"
+    name: "DevOps Automator"
+    discord_account: "devops"
+    discord_token: "YOUR_DEVOPS_BOT_TOKEN_HERE"
+    agency_role: "engineering-devops-automator"
+
+  # ---- Agent 6: Code Reviewer ----
+  - id: "code-reviewer"
+    name: "Code Reviewer"
+    discord_account: "reviewer"
+    discord_token: "YOUR_REVIEWER_BOT_TOKEN_HERE"
+    agency_role: "engineering-code-reviewer"
+
+# ===========================================
+# Available Agency Roles (Reference)
+# 可用的 Agency Roles（參考）
+# ===========================================
+# 
+# Blockchain / 區塊鏈：
+#   - blockchain-security-auditor
+#   - engineering-solidity-smart-contract-engineer
+#
+# Engineering / 工程：
+#   - engineering-backend-architect
+#   - engineering-frontend-developer
+#   - engineering-devops-automator
+#   - engineering-code-reviewer
+#   - engineering-ai-engineer
+#   - engineering-database-optimizer
+#   - engineering-security-engineer
+#   - engineering-sre
+#   - engineering-technical-writer
+#
+# Design / 設計：
+#   - design-ui-designer
+#   - design-ux-architect
+#   - design-ux-researcher
+#
+# Management / 管理：
+#   - project-manager-senior
+#   - product-manager
+#   - agents-orchestrator
+#
+# Full list / 完整列表：
+# https://github.com/aispec-org/agency-agents-zh

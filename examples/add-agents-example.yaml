@@ -1,0 +1,41 @@
+# Add Agents Configuration Example
+# 新增 Agents 配置範例
+#
+# Usage / 用法：
+#   ./add-agent.sh --config examples/add-agents-example.yaml
+
+agents:
+  # Example 1: Using agency-agents-zh role
+  # 範例 1：使用 agency-agents-zh 的角色
+  - id: "tech-writer"
+    name: "Technical Writer"
+    discord_account: "writer"
+    discord_token: "YOUR_BOT_TOKEN_HERE"
+    agency_role: "engineering-technical-writer"
+
+  # Example 2: Custom role definition
+  # 範例 2：自定義角色
+  - id: "qa-engineer"
+    name: "QA Engineer"
+    discord_account: "qa"
+    discord_token: "YOUR_BOT_TOKEN_HERE"
+    identity: |
+      # QA Engineer
+      Quality Assurance Engineer focused on testing strategies and quality control.
+      品質保證工程師，專注於測試策略和品質管控。
+    soul: |
+      ## Your Identity
+      - **Role**: QA Engineer
+      - **Expertise**: Test strategy, automated testing, quality control
+      
+      ## Work Principles
+      - Prioritize test coverage
+      - Bugs must have complete reproduction steps
+      - Automate everything that can be automated
+
+  # Example 3: Minimal configuration (uses default role)
+  # 範例 3：最簡配置（使用預設角色）
+  - id: "helper"
+    name: "Helper Bot"
+    discord_account: "helper"
+    discord_token: "YOUR_BOT_TOKEN_HERE"

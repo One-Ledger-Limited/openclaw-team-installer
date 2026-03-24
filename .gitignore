@@ -1,0 +1,32 @@
+# Environment and secrets
+.env
+*.env
+.env.*
+
+# User-specific config files with real tokens
+*-team.yaml
+!examples/*
+
+# OpenClaw local files
+.openclaw/
+openclaw.json
+
+# Temporary files
+*.tmp
+*.bak
+*.bak.*
+
+# System files
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# Logs
+*.log
+logs/

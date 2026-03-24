@@ -1,0 +1,64 @@
+# OpenClaw Multi-Agent Team Configuration Template
+# 空白模板 - Blank Template
+#
+# Fill in your values and rename to team-config.yaml
+# 請填入您的配置，然後重新命名為 team-config.yaml
+
+discord:
+  guild_id: "*"
+  require_mention: true
+  allowed_users:
+    - "YOUR_DISCORD_USER_ID"
+    - "*"
+
+shared:
+  enabled: true
+  directory: "shared"
+
+main_agent:
+  id: "main"
+  name: "Main Assistant"
+  discord_token: "YOUR_MAIN_BOT_TOKEN"
+  identity: |
+    # Main Assistant
+    Your primary AI assistant.
+  soul: |
+    ## Role
+    - Your chief AI assistant
+
+# Add or remove agents as needed
+# 根據需要增減 agents
+agents:
+  - id: "agent-1"
+    name: "Agent One"
+    discord_account: "agent1"
+    discord_token: "YOUR_AGENT1_BOT_TOKEN"
+    agency_role: "engineering-backend-architect"
+
+  - id: "agent-2"
+    name: "Agent Two"
+    discord_account: "agent2"
+    discord_token: "YOUR_AGENT2_BOT_TOKEN"
+    # Custom role (when not using agency_role)
+    identity: |
+      # Agent Two
+      Custom identity description
+    soul: |
+      ## Role
+      - Custom soul description
+
+# Available agency_role options:
+# - engineering-solidity-smart-contract-engineer
+# - blockchain-security-auditor
+# - engineering-backend-architect
+# - engineering-frontend-developer
+# - engineering-devops-automator
+# - engineering-code-reviewer
+# - engineering-ai-engineer
+# - engineering-security-engineer
+# - design-ui-designer
+# - design-ux-architect
+# - project-manager-senior
+# - agents-orchestrator
+#
+# Full list: https://github.com/aispec-org/agency-agents-zh
